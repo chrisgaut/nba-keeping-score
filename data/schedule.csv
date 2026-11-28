@@ -269,17 +269,17 @@ game_id,game_date,start_time_et,visitor_abbr,visitor_name,home_abbr,home_name,bo
 202611250OKC,2026-11-25,7:30p,MIN,Minnesota Timberwolves,OKC,Oklahoma City Thunder,https://www.basketball-reference.com/boxscores/202611250OKC.html,final,NBA Cup
 202611250PHI,2026-11-25,5:00p,MIA,Miami Heat,PHI,Philadelphia 76ers,https://www.basketball-reference.com/boxscores/202611250PHI.html,final,NBA Cup
 202611250POR,2026-11-25,10:00p,SAS,San Antonio Spurs,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202611250POR.html,final,NBA Cup
-202611270BOS,2026-11-27,8:00p,ATL,Atlanta Hawks,BOS,Boston Celtics,https://www.basketball-reference.com/boxscores/202611270BOS.html,scheduled,NBA Cup
-202611270DET,2026-11-27,7:30p,MIL,Milwaukee Bucks,DET,Detroit Pistons,https://www.basketball-reference.com/boxscores/202611270DET.html,scheduled,NBA Cup
-202611270IND,2026-11-27,7:30p,PHI,Philadelphia 76ers,IND,Indiana Pacers,https://www.basketball-reference.com/boxscores/202611270IND.html,scheduled,NBA Cup
-202611270LAC,2026-11-27,9:30p,NOP,New Orleans Pelicans,LAC,Los Angeles Clippers,https://www.basketball-reference.com/boxscores/202611270LAC.html,scheduled,NBA Cup
-202611270MIN,2026-11-27,8:30p,MEM,Memphis Grizzlies,MIN,Minnesota Timberwolves,https://www.basketball-reference.com/boxscores/202611270MIN.html,scheduled,NBA Cup
-202611270NYK,2026-11-27,7:00p,MIA,Miami Heat,NYK,New York Knicks,https://www.basketball-reference.com/boxscores/202611270NYK.html,scheduled,NBA Cup
-202611270PHO,2026-11-27,9:00p,DAL,Dallas Mavericks,PHO,Phoenix Suns,https://www.basketball-reference.com/boxscores/202611270PHO.html,scheduled,NBA Cup
-202611270POR,2026-11-27,9:30p,GSW,Golden State Warriors,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202611270POR.html,scheduled,NBA Cup
-202611270SAS,2026-11-27,9:30p,LAL,Los Angeles Lakers,SAS,San Antonio Spurs,https://www.basketball-reference.com/boxscores/202611270SAS.html,scheduled,NBA Cup
-202611270TOR,2026-11-27,7:30p,BRK,Brooklyn Nets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202611270TOR.html,scheduled,NBA Cup
-202611270UTA,2026-11-27,9:30p,DEN,Denver Nuggets,UTA,Utah Jazz,https://www.basketball-reference.com/boxscores/202611270UTA.html,scheduled,NBA Cup
+202611270BOS,2026-11-27,8:00p,ATL,Atlanta Hawks,BOS,Boston Celtics,https://www.basketball-reference.com/boxscores/202611270BOS.html,final,NBA Cup
+202611270DET,2026-11-27,7:30p,MIL,Milwaukee Bucks,DET,Detroit Pistons,https://www.basketball-reference.com/boxscores/202611270DET.html,final,NBA Cup
+202611270IND,2026-11-27,7:30p,PHI,Philadelphia 76ers,IND,Indiana Pacers,https://www.basketball-reference.com/boxscores/202611270IND.html,final,NBA Cup
+202611270LAC,2026-11-27,9:30p,NOP,New Orleans Pelicans,LAC,Los Angeles Clippers,https://www.basketball-reference.com/boxscores/202611270LAC.html,final,NBA Cup
+202611270MIN,2026-11-27,8:30p,MEM,Memphis Grizzlies,MIN,Minnesota Timberwolves,https://www.basketball-reference.com/boxscores/202611270MIN.html,final,NBA Cup
+202611270NYK,2026-11-27,7:00p,MIA,Miami Heat,NYK,New York Knicks,https://www.basketball-reference.com/boxscores/202611270NYK.html,final,NBA Cup
+202611270PHO,2026-11-27,9:00p,DAL,Dallas Mavericks,PHO,Phoenix Suns,https://www.basketball-reference.com/boxscores/202611270PHO.html,final,NBA Cup
+202611270POR,2026-11-27,9:30p,GSW,Golden State Warriors,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202611270POR.html,final,NBA Cup
+202611270SAS,2026-11-27,9:30p,LAL,Los Angeles Lakers,SAS,San Antonio Spurs,https://www.basketball-reference.com/boxscores/202611270SAS.html,final,NBA Cup
+202611270TOR,2026-11-27,7:30p,BRK,Brooklyn Nets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202611270TOR.html,final,NBA Cup
+202611270UTA,2026-11-27,9:30p,DEN,Denver Nuggets,UTA,Utah Jazz,https://www.basketball-reference.com/boxscores/202611270UTA.html,final,NBA Cup
 202611280CHI,2026-11-28,8:00p,IND,Indiana Pacers,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202611280CHI.html,scheduled,
 202611280CHO,2026-11-28,6:00p,BRK,Brooklyn Nets,CHO,Charlotte Hornets,https://www.basketball-reference.com/boxscores/202611280CHO.html,scheduled,
 202611280HOU,2026-11-28,8:30p,PHI,Philadelphia 76ers,HOU,Houston Rockets,https://www.basketball-reference.com/boxscores/202611280HOU.html,scheduled,
