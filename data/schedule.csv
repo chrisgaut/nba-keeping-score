@@ -280,11 +280,11 @@ game_id,game_date,start_time_et,visitor_abbr,visitor_name,home_abbr,home_name,bo
 202611270SAS,2026-11-27,9:30p,LAL,Los Angeles Lakers,SAS,San Antonio Spurs,https://www.basketball-reference.com/boxscores/202611270SAS.html,final,NBA Cup
 202611270TOR,2026-11-27,7:30p,BRK,Brooklyn Nets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202611270TOR.html,final,NBA Cup
 202611270UTA,2026-11-27,9:30p,DEN,Denver Nuggets,UTA,Utah Jazz,https://www.basketball-reference.com/boxscores/202611270UTA.html,final,NBA Cup
-202611280CHI,2026-11-28,8:00p,IND,Indiana Pacers,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202611280CHI.html,scheduled,
-202611280CHO,2026-11-28,6:00p,BRK,Brooklyn Nets,CHO,Charlotte Hornets,https://www.basketball-reference.com/boxscores/202611280CHO.html,scheduled,
-202611280HOU,2026-11-28,8:30p,PHI,Philadelphia 76ers,HOU,Houston Rockets,https://www.basketball-reference.com/boxscores/202611280HOU.html,scheduled,
-202611280MIL,2026-11-28,8:00p,OKC,Oklahoma City Thunder,MIL,Milwaukee Bucks,https://www.basketball-reference.com/boxscores/202611280MIL.html,scheduled,
-202611280WAS,2026-11-28,5:00p,ORL,Orlando Magic,WAS,Washington Wizards,https://www.basketball-reference.com/boxscores/202611280WAS.html,scheduled,
+202611280CHI,2026-11-28,8:00p,IND,Indiana Pacers,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202611280CHI.html,final,
+202611280CHO,2026-11-28,6:00p,BRK,Brooklyn Nets,CHO,Charlotte Hornets,https://www.basketball-reference.com/boxscores/202611280CHO.html,final,
+202611280HOU,2026-11-28,8:30p,PHI,Philadelphia 76ers,HOU,Houston Rockets,https://www.basketball-reference.com/boxscores/202611280HOU.html,final,
+202611280MIL,2026-11-28,8:00p,OKC,Oklahoma City Thunder,MIL,Milwaukee Bucks,https://www.basketball-reference.com/boxscores/202611280MIL.html,final,
+202611280WAS,2026-11-28,5:00p,ORL,Orlando Magic,WAS,Washington Wizards,https://www.basketball-reference.com/boxscores/202611280WAS.html,final,
 202611290CLE,2026-11-29,3:30p,MIA,Miami Heat,CLE,Cleveland Cavaliers,https://www.basketball-reference.com/boxscores/202611290CLE.html,scheduled,
 202611290DET,2026-11-29,6:00p,ORL,Orlando Magic,DET,Detroit Pistons,https://www.basketball-reference.com/boxscores/202611290DET.html,scheduled,
 202611290GSW,2026-11-29,8:30p,LAC,Los Angeles Clippers,GSW,Golden State Warriors,https://www.basketball-reference.com/boxscores/202611290GSW.html,scheduled,
