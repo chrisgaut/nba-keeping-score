@@ -321,9 +321,9 @@ game_id,game_date,start_time_et,visitor_abbr,visitor_name,home_abbr,home_name,bo
 202612020PHI,2026-12-02,7:00p,DEN,Denver Nuggets,PHI,Philadelphia 76ers,https://www.basketball-reference.com/boxscores/202612020PHI.html,final,
 202612020PHO,2026-12-02,9:00p,SAC,Sacramento Kings,PHO,Phoenix Suns,https://www.basketball-reference.com/boxscores/202612020PHO.html,final,
 202612020SAS,2026-12-02,8:00p,TOR,Toronto Raptors,SAS,San Antonio Spurs,https://www.basketball-reference.com/boxscores/202612020SAS.html,final,
-202612030CHI,2026-12-03,8:00p,CLE,Cleveland Cavaliers,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202612030CHI.html,scheduled,
-202612030MIA,2026-12-03,7:30p,WAS,Washington Wizards,MIA,Miami Heat,https://www.basketball-reference.com/boxscores/202612030MIA.html,scheduled,
-202612030POR,2026-12-03,10:00p,UTA,Utah Jazz,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202612030POR.html,scheduled,
+202612030CHI,2026-12-03,8:00p,CLE,Cleveland Cavaliers,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202612030CHI.html,final,
+202612030MIA,2026-12-03,7:30p,WAS,Washington Wizards,MIA,Miami Heat,https://www.basketball-reference.com/boxscores/202612030MIA.html,final,
+202612030POR,2026-12-03,10:00p,UTA,Utah Jazz,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202612030POR.html,final,
 202612040ATL,2026-12-04,7:00p,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,https://www.basketball-reference.com/boxscores/202612040ATL.html,scheduled,NBA Cup
 202612040DAL,2026-12-04,9:30p,SAS,San Antonio Spurs,DAL,Dallas Mavericks,https://www.basketball-reference.com/boxscores/202612040DAL.html,scheduled,NBA Cup
 202612050DET,2026-12-05,7:30p,BOS,Boston Celtics,DET,Detroit Pistons,https://www.basketball-reference.com/boxscores/202612050DET.html,scheduled,NBA Cup
