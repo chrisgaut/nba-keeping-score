@@ -328,17 +328,17 @@ game_id,game_date,start_time_et,visitor_abbr,visitor_name,home_abbr,home_name,bo
 202612040DAL,2026-12-04,9:30p,SAS,San Antonio Spurs,DAL,Dallas Mavericks,https://www.basketball-reference.com/boxscores/202612040DAL.html,final,NBA Cup
 202612050DET,2026-12-05,7:30p,BOS,Boston Celtics,DET,Detroit Pistons,https://www.basketball-reference.com/boxscores/202612050DET.html,final,NBA Cup
 202612050POR,2026-12-05,10:00p,MEM,Memphis Grizzlies,POR,Portland Trail Blazers,https://www.basketball-reference.com/boxscores/202612050POR.html,final,NBA Cup
-202612060CLE,2026-12-06,6:00p,ORL,Orlando Magic,CLE,Cleveland Cavaliers,https://www.basketball-reference.com/boxscores/202612060CLE.html,scheduled,
-202612060DEN,2026-12-06,9:00p,SAC,Sacramento Kings,DEN,Denver Nuggets,https://www.basketball-reference.com/boxscores/202612060DEN.html,scheduled,
-202612060HOU,2026-12-06,3:30p,PHO,Phoenix Suns,HOU,Houston Rockets,https://www.basketball-reference.com/boxscores/202612060HOU.html,scheduled,
-202612060MIN,2026-12-06,7:00p,LAC,Los Angeles Clippers,MIN,Minnesota Timberwolves,https://www.basketball-reference.com/boxscores/202612060MIN.html,scheduled,
-202612060NYK,2026-12-06,6:00p,WAS,Washington Wizards,NYK,New York Knicks,https://www.basketball-reference.com/boxscores/202612060NYK.html,scheduled,
-202612060OKC,2026-12-06,7:00p,LAL,Los Angeles Lakers,OKC,Oklahoma City Thunder,https://www.basketball-reference.com/boxscores/202612060OKC.html,scheduled,
-202612060UTA,2026-12-06,5:00p,MIL,Milwaukee Bucks,UTA,Utah Jazz,https://www.basketball-reference.com/boxscores/202612060UTA.html,scheduled,
-202612070CHI,2026-12-07,8:00p,BRK,Brooklyn Nets,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202612070CHI.html,scheduled,
-202612070IND,2026-12-07,7:00p,MIA,Miami Heat,IND,Indiana Pacers,https://www.basketball-reference.com/boxscores/202612070IND.html,scheduled,
-202612070NOP,2026-12-07,8:00p,GSW,Golden State Warriors,NOP,New Orleans Pelicans,https://www.basketball-reference.com/boxscores/202612070NOP.html,scheduled,
-202612070TOR,2026-12-07,7:30p,CHO,Charlotte Hornets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202612070TOR.html,scheduled,
+202612060CLE,2026-12-06,6:00p,ORL,Orlando Magic,CLE,Cleveland Cavaliers,https://www.basketball-reference.com/boxscores/202612060CLE.html,final,
+202612060DEN,2026-12-06,9:00p,SAC,Sacramento Kings,DEN,Denver Nuggets,https://www.basketball-reference.com/boxscores/202612060DEN.html,final,
+202612060HOU,2026-12-06,3:30p,PHO,Phoenix Suns,HOU,Houston Rockets,https://www.basketball-reference.com/boxscores/202612060HOU.html,final,
+202612060MIN,2026-12-06,7:00p,LAC,Los Angeles Clippers,MIN,Minnesota Timberwolves,https://www.basketball-reference.com/boxscores/202612060MIN.html,final,
+202612060NYK,2026-12-06,6:00p,WAS,Washington Wizards,NYK,New York Knicks,https://www.basketball-reference.com/boxscores/202612060NYK.html,final,
+202612060OKC,2026-12-06,7:00p,LAL,Los Angeles Lakers,OKC,Oklahoma City Thunder,https://www.basketball-reference.com/boxscores/202612060OKC.html,final,
+202612060UTA,2026-12-06,5:00p,MIL,Milwaukee Bucks,UTA,Utah Jazz,https://www.basketball-reference.com/boxscores/202612060UTA.html,final,
+202612070CHI,2026-12-07,8:00p,BRK,Brooklyn Nets,CHI,Chicago Bulls,https://www.basketball-reference.com/boxscores/202612070CHI.html,final,
+202612070IND,2026-12-07,7:00p,MIA,Miami Heat,IND,Indiana Pacers,https://www.basketball-reference.com/boxscores/202612070IND.html,final,
+202612070NOP,2026-12-07,8:00p,GSW,Golden State Warriors,NOP,New Orleans Pelicans,https://www.basketball-reference.com/boxscores/202612070NOP.html,final,
+202612070TOR,2026-12-07,7:30p,CHO,Charlotte Hornets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202612070TOR.html,final,
 202612080ATL,2026-12-08,7:00p,BOS,Boston Celtics,ATL,Atlanta Hawks,https://www.basketball-reference.com/boxscores/202612080ATL.html,scheduled,NBA Cup
 202612080MEM,2026-12-08,9:30p,SAS,San Antonio Spurs,MEM,Memphis Grizzlies,https://www.basketball-reference.com/boxscores/202612080MEM.html,scheduled,NBA Cup
 202612100BRK,2026-12-10,7:30p,NOP,New Orleans Pelicans,BRK,Brooklyn Nets,https://www.basketball-reference.com/boxscores/202612100BRK.html,scheduled,
