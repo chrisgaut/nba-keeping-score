@@ -339,8 +339,8 @@ game_id,game_date,start_time_et,visitor_abbr,visitor_name,home_abbr,home_name,bo
 202612070IND,2026-12-07,7:00p,MIA,Miami Heat,IND,Indiana Pacers,https://www.basketball-reference.com/boxscores/202612070IND.html,final,
 202612070NOP,2026-12-07,8:00p,GSW,Golden State Warriors,NOP,New Orleans Pelicans,https://www.basketball-reference.com/boxscores/202612070NOP.html,final,
 202612070TOR,2026-12-07,7:30p,CHO,Charlotte Hornets,TOR,Toronto Raptors,https://www.basketball-reference.com/boxscores/202612070TOR.html,final,
-202612080ATL,2026-12-08,7:00p,BOS,Boston Celtics,ATL,Atlanta Hawks,https://www.basketball-reference.com/boxscores/202612080ATL.html,scheduled,NBA Cup
-202612080MEM,2026-12-08,9:30p,SAS,San Antonio Spurs,MEM,Memphis Grizzlies,https://www.basketball-reference.com/boxscores/202612080MEM.html,scheduled,NBA Cup
+202612080ATL,2026-12-08,7:00p,BOS,Boston Celtics,ATL,Atlanta Hawks,https://www.basketball-reference.com/boxscores/202612080ATL.html,final,NBA Cup
+202612080MEM,2026-12-08,9:30p,SAS,San Antonio Spurs,MEM,Memphis Grizzlies,https://www.basketball-reference.com/boxscores/202612080MEM.html,final,NBA Cup
 202612100BRK,2026-12-10,7:30p,NOP,New Orleans Pelicans,BRK,Brooklyn Nets,https://www.basketball-reference.com/boxscores/202612100BRK.html,scheduled,
 202612100CHO,2026-12-10,7:00p,NYK,New York Knicks,CHO,Charlotte Hornets,https://www.basketball-reference.com/boxscores/202612100CHO.html,scheduled,
 202612100DAL,2026-12-10,8:00p,POR,Portland Trail Blazers,DAL,Dallas Mavericks,https://www.basketball-reference.com/boxscores/202612100DAL.html,scheduled,
